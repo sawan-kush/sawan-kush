@@ -24,7 +24,7 @@ Computer Science undergraduate focused on **Generative AI, Agentic AI and Machin
 
 **Machine learning and data**
 
-<img src="https://skillicons.dev/icons?i=python,numpy,pandas,sklearn,tensorflow,pytorch&theme=dark" alt="Python, NumPy, Pandas, scikit-learn, TensorFlow, PyTorch">
+<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" height="48">&nbsp;<img src="./assets/numpy.svg" alt="NumPy" height="48">&nbsp;<img src="./assets/pandas.svg" alt="Pandas" height="48">&nbsp;<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" alt="scikit-learn, TensorFlow, PyTorch" height="48">
 <br>
 <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-0B1630?style=flat-square">
 <img alt="Deep Learning" src="https://img.shields.io/badge/Deep%20Learning-0B1630?style=flat-square">
@@ -45,7 +45,7 @@ Computer Science undergraduate focused on **Generative AI, Agentic AI and Machin
 
 **Backend and data**
 
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase,neo4j,redis&theme=dark" alt="FastAPI, PostgreSQL, Supabase, Neo4j, Redis">
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase&theme=dark" alt="FastAPI, PostgreSQL, Supabase" height="48">&nbsp;<img src="./assets/neo4j.svg" alt="Neo4j" height="48">&nbsp;<img src="https://skillicons.dev/icons?i=redis&theme=dark" alt="Redis" height="48">
 
 <br><br>
 
