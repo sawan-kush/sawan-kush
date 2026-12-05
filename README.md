@@ -14,7 +14,11 @@
 
 <br>
 
-Computer Science undergraduate focused on **Generative AI, Agentic AI and Machine Learning**. I like projects where the hard part is retrieval quality, tool use or evaluation, not just calling an LLM API. Most of my work is in Python, with FastAPI backends and small React/Next.js frontends so the systems can be used by real people.
+I'm an AI/ML engineer who builds retrieval systems and agents that hold up outside a notebook, owning the pipeline from data → retrieval → answer, including the evaluation that shows it actually works.
+
+My work sits at the intersection of agentic RAG, LLM orchestration, and backend systems. I care about grounded answers, measurable retrieval quality, and turning complex AI pipelines into products that feel simple and fast.
+
+Currently building Agentic RAG, multi-agent workflows and voice agents as an AI Intern at OneTab AI, alongside Nyaya Sathi, a citation-traceable legal AI over 3,770 statute sections across 24 Indian acts, scored on 84 graded retrieval questions..
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
