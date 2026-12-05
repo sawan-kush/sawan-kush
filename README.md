@@ -21,38 +21,18 @@ Computer Science undergraduate focused on **Generative AI, Agentic AI and Machin
 <h2 align="center">Tech Stack</h2>
 
 <div align="center">
-
-**Machine learning and data**
-
-<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" height="48">&nbsp;<img src="./assets/numpy.svg" alt="NumPy" height="48">&nbsp;<img src="./assets/pandas.svg" alt="Pandas" height="48">&nbsp;<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" alt="scikit-learn, TensorFlow, PyTorch" height="48">
-<br>
-<img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-0B1630?style=flat-square">
-<img alt="Deep Learning" src="https://img.shields.io/badge/Deep%20Learning-0B1630?style=flat-square">
-<img alt="NLP" src="https://img.shields.io/badge/NLP-0B1630?style=flat-square">
-
+<b>Machine learning and data</b><br>
+<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" height="48">&nbsp;<img src="./assets/numpy.svg" alt="NumPy" height="48">&nbsp;<img src="./assets/pandas.svg" alt="Pandas" height="48">&nbsp;<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" alt="scikit-learn, TensorFlow, PyTorch" height="48"><br>
+<img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-0B1630?style=flat-square"> <img alt="Deep Learning" src="https://img.shields.io/badge/Deep%20Learning-0B1630?style=flat-square"> <img alt="NLP" src="https://img.shields.io/badge/NLP-0B1630?style=flat-square">
 <br><br>
-
-**Generative AI and agents**
-
-<img alt="LLMs" src="https://img.shields.io/badge/LLMs-0B1630?style=flat-square&logo=googlegemini&logoColor=22D3EE">
-<img alt="RAG" src="https://img.shields.io/badge/RAG-0B1630?style=flat-square">
-<img alt="Agentic AI" src="https://img.shields.io/badge/Agentic%20AI-0B1630?style=flat-square">
-<img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-0B1630?style=flat-square">
-<img alt="Pinecone" src="https://img.shields.io/badge/Pinecone-0B1630?style=flat-square&logo=pinecone&logoColor=22D3EE">
-<img alt="Gemini" src="https://img.shields.io/badge/Gemini-0B1630?style=flat-square&logo=googlegemini&logoColor=22D3EE">
-
+<b>Generative AI and agents</b><br>
+<img alt="LLMs" src="https://img.shields.io/badge/LLMs-0B1630?style=flat-square&logo=googlegemini&logoColor=22D3EE"> <img alt="RAG" src="https://img.shields.io/badge/RAG-0B1630?style=flat-square"> <img alt="Agentic AI" src="https://img.shields.io/badge/Agentic%20AI-0B1630?style=flat-square"> <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-0B1630?style=flat-square"> <img alt="Pinecone" src="https://img.shields.io/badge/Pinecone-0B1630?style=flat-square&logo=pinecone&logoColor=22D3EE"> <img alt="Gemini" src="https://img.shields.io/badge/Gemini-0B1630?style=flat-square&logo=googlegemini&logoColor=22D3EE">
 <br><br>
-
-**Backend and data**
-
+<b>Backend and data</b><br>
 <img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase&theme=dark" alt="FastAPI, PostgreSQL, Supabase" height="48">&nbsp;<img src="./assets/neo4j.svg" alt="Neo4j" height="48">&nbsp;<img src="https://skillicons.dev/icons?i=redis&theme=dark" alt="Redis" height="48">
-
 <br><br>
-
-**Frontend, tooling and deployment**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,docker,git,github,vercel&theme=dark" alt="React, Next.js, TypeScript, Tailwind CSS, Docker, Git, GitHub, Vercel">
-
+<b>Frontend, tooling and deployment</b><br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,docker,git,github,vercel&theme=dark" alt="React, Next.js, TypeScript, Tailwind CSS, Docker, Git, GitHub, Vercel" height="48">
 </div>
 
 <img src="./assets/divider.svg" alt="" width="100%">
@@ -61,8 +41,8 @@ Computer Science undergraduate focused on **Generative AI, Agentic AI and Machin
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sawan-kush&show_icons=true&hide_border=false&border_color=1E3358&bg_color=0B1630&title_color=22D3EE&icon_color=3B82F6&text_color=C9D6EA">
-<img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sawan-kush&layout=compact&hide_border=false&border_color=1E3358&bg_color=0B1630&title_color=22D3EE&text_color=C9D6EA">
+<img height="170" alt="GitHub stats" src="https://github-readme-stats-sigma-five.vercel.app/api?username=sawan-kush&show_icons=true&hide_border=false&border_color=1E3358&bg_color=0B1630&title_color=22D3EE&icon_color=3B82F6&text_color=C9D6EA">
+<img height="170" alt="Most used languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sawan-kush&layout=compact&hide_border=false&border_color=1E3358&bg_color=0B1630&title_color=22D3EE&text_color=C9D6EA">
 
 <br>
 
@@ -88,8 +68,8 @@ I'm happy to talk about RAG, agent design, retrieval evaluation or ML projects, 
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1630?style=for-the-badge&logo=linkedin&logoColor=22D3EE"></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img alt="Email" src="https://img.shields.io/badge/Email-0B1630?style=for-the-badge&logo=gmail&logoColor=22D3EE"></a>
+<a href="https://www.linkedin.com/in/sawan-kushwah-40272a360"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1630?style=for-the-badge&logo=linkedin&logoColor=22D3EE"></a>
+<a href="mailto:sawankushwah0902@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0B1630?style=for-the-badge&logo=gmail&logoColor=22D3EE"></a>
 <a href="https://github.com/sawan-kush"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-0B1630?style=for-the-badge&logo=github&logoColor=22D3EE"></a>
 
 <br><br>
