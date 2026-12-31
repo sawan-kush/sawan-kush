@@ -8,7 +8,7 @@
 
 <br>
 
-<a href="https://github.com/sawan-kush?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-16-0B1630?style=for-the-badge&logo=github&logoColor=22D3EE"></a>
+<a href="https://github.com/sawan-kush?tab=repositories"><img alt="Public repository count" src="./profile/repos.svg" height="44"></a>
 
 </div>
 
@@ -41,16 +41,15 @@ Currently building Agentic RAG, multi-agent workflows and voice agents as an AI 
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
-<h2 align="center">GitHub Analytics</h2>
+<h2 align="center">GitHub Activity</h2>
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="./profile/stats.svg">
-<img height="170" alt="Most used languages" src="./profile/top-langs.svg">
+<img alt="Most used languages" src="./profile/languages.svg" width="600">
 
-<br>
+<br><br>
 
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=sawan-kush&background=0B1630&border=1E3358&stroke=1E3358&ring=22D3EE&fire=3B82F6&currStreakNum=E6EDF7&sideNums=E6EDF7&currStreakLabel=22D3EE&sideLabels=C9D6EA&dates=8FA3C0">
+<img alt="Total contributions, current streak and longest streak" src="./profile/contributions.svg" width="600">
 
 <br><br>
 
