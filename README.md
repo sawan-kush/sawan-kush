@@ -18,7 +18,7 @@ I'm an AI/ML engineer who builds retrieval systems and agents that hold up outsi
 
 My work sits at the intersection of agentic RAG, LLM orchestration, and backend systems. I care about grounded answers, measurable retrieval quality, and turning complex AI pipelines into products that feel simple and fast.
 
-Currently building Agentic RAG, multi-agent workflows and voice agents as an AI Intern at OneTab AI, alongside Nyaya Sathi, a citation-traceable legal AI over 3,770 statute sections across 24 Indian acts, scored on 84 graded retrieval questions..
+Currently building Agentic RAG, multi-agent workflows and voice agents as an AI Intern at OneTab AI, alongside Nyaya Sathi, a citation-traceable legal AI over 3,770 statute sections across 24 Indian acts, scored on 84 graded retrieval questions.
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
@@ -45,8 +45,8 @@ Currently building Agentic RAG, multi-agent workflows and voice agents as an AI 
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats-sigma-five.vercel.app/api?username=sawan-kush&show_icons=true&hide_border=false&border_color=1E3358&bg_color=0B1630&title_color=22D3EE&icon_color=3B82F6&text_color=C9D6EA">
-<img height="170" alt="Most used languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sawan-kush&layout=compact&hide_border=false&border_color=1E3358&bg_color=0B1630&title_color=22D3EE&text_color=C9D6EA">
+<img height="170" alt="GitHub stats" src="./profile/stats.svg">
+<img height="170" alt="Most used languages" src="./profile/top-langs.svg">
 
 <br>
 
