@@ -74,7 +74,11 @@ def span(a, b):
     if not a:
         return "No active streak"
     f = lambda d: f"{d:%b} {d.day}, {d.year}"
-    return f(a) if a == b else f"{f(a)} to {f(b)}"
+    if a == b:
+        return f(a)
+    if a.year == b.year:
+        return f"{a:%b} {a.day} to {f(b)}"
+    return f"{f(a)} to {f(b)}"
 
 
 def svg(w, h, label, body):
@@ -122,19 +126,18 @@ def contributions_card(days, today):
     active = [d for d, v in days.items() if v and d <= today]
     first = min(active) if active else today
     (cur, ca, cb), (best, ba, bb) = streaks(days, today)
-    body = text(32, 44, "Contributions", 22, TEXT, 600)
-    # current streak is the focal number; the other two sit below it
-    body += text(32, 122, cur, 60, CYAN, 700)
-    body += text(568, 100, "Current streak in days", 17, TEXT, 600, "end")
-    body += text(568, 124, span(ca, cb), 15, MUTED, 400, "end")
-    body += f'<path d="M32 148H568M300 168V246" stroke="{LINE}"/>'
-    for x, num, name, note in [
-        (32, f"{total:,}", "Total contributions", f"Since {first:%b} {first.year}"),
-        (326, best, "Longest streak in days", span(ba, bb)),
+    body = f'<path d="M200 36V164M400 36V164" stroke="{LINE}"/>'
+    # each number sits directly above its own label, total first
+    for x, num, colour, name, note in [
+        (100, f"{total:,}", CYAN, "Total contributions", f"Since {first:%b} {first.year}"),
+        (300, cur, TEXT, "Current streak (days)", span(ca, cb)),
+        (500, best, TEXT, "Longest streak (days)", span(ba, bb)),
     ]:
-        body += text(x, 196, num, 34, TEXT, 700) + text(x, 222, name, 16) + text(x, 244, note, 14, MUTED)
+        body += text(x, 86, num, 46, colour, 700, "middle")
+        body += text(x, 126, name, 16, TEXT, 600, "middle")
+        body += text(x, 154, note, 13, MUTED, 400, "middle")
     label = f"{total} total contributions, current streak {cur} days, longest streak {best} days"
-    return svg(600, 268, label, body)
+    return svg(600, 200, label, body)
 
 
 def build(repos, langs, days, today, out="profile"):
